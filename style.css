@@ -1,0 +1,55 @@
+/* Settings panel uses the native extension drawer. */
+#st-line-columns-settings .stlc-check { display:flex; align-items:center; gap:.45em; margin:.55em 0; }
+#st-line-columns-settings .stlc-label-row,
+#st-line-columns-settings .stlc-range-labels { display:flex; justify-content:space-between; align-items:center; gap:.5em; }
+#st-line-columns-settings .stlc-label-row { margin-top:.8em; font-weight:600; }
+#st-line-columns-settings #stlc-value { font-variant-numeric:tabular-nums; }
+#st-line-columns-settings #stlc-slider { width:100%; box-sizing:border-box; margin:.5em 0; }
+#st-line-columns-settings .stlc-range-labels,
+#st-line-columns-settings .stlc-note { font-size:.85em; opacity:.8; }
+#st-line-columns-settings .stlc-reset { margin:.5em 0; width:auto; padding:.3em .65em; }
+
+
+@supports (container-type: inline-size) and (font-size: 1cqi) {
+    html.stlc-enabled.stlc-all-screens #chat .mes:not([is_system="true"]) .mes_text { container-type: inline-size; }
+    html.stlc-enabled.stlc-all-screens #chat .mes:not([is_system="true"]) .mes_text > p,
+html.stlc-enabled.stlc-all-screens #chat .mes:not([is_system="true"]) .mes_text > blockquote > p {
+        font-size: calc(100cqi / var(--stlc-columns, 16) - .02px) !important;
+        line-height: 1.65 !important;
+        letter-spacing: 0 !important;
+        -webkit-text-size-adjust: none;
+        text-size-adjust: none;
+    }
+}
+html.stlc-enabled.stlc-all-screens.stlc-fallback #chat .mes:not([is_system="true"]) .mes_text > p,
+html.stlc-enabled.stlc-all-screens.stlc-fallback #chat .mes:not([is_system="true"]) .mes_text > blockquote > p {
+    font-size: calc(var(--stlc-fallback-width, 16em) / var(--stlc-columns, 16) - .02px) !important;
+    line-height: 1.65 !important;
+    letter-spacing: 0 !important;
+    -webkit-text-size-adjust: none;
+    text-size-adjust: none;
+}
+
+@media (max-width: 900px), (pointer: coarse) {
+
+@supports (container-type: inline-size) and (font-size: 1cqi) {
+    html.stlc-enabled:not(.stlc-all-screens) #chat .mes:not([is_system="true"]) .mes_text { container-type: inline-size; }
+    html.stlc-enabled:not(.stlc-all-screens) #chat .mes:not([is_system="true"]) .mes_text > p,
+html.stlc-enabled:not(.stlc-all-screens) #chat .mes:not([is_system="true"]) .mes_text > blockquote > p {
+        font-size: calc(100cqi / var(--stlc-columns, 16) - .02px) !important;
+        line-height: 1.65 !important;
+        letter-spacing: 0 !important;
+        -webkit-text-size-adjust: none;
+        text-size-adjust: none;
+    }
+}
+html.stlc-enabled:not(.stlc-all-screens).stlc-fallback #chat .mes:not([is_system="true"]) .mes_text > p,
+html.stlc-enabled:not(.stlc-all-screens).stlc-fallback #chat .mes:not([is_system="true"]) .mes_text > blockquote > p {
+    font-size: calc(var(--stlc-fallback-width, 16em) / var(--stlc-columns, 16) - .02px) !important;
+    line-height: 1.65 !important;
+    letter-spacing: 0 !important;
+    -webkit-text-size-adjust: none;
+    text-size-adjust: none;
+}
+
+}

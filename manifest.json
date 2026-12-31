@@ -1,0 +1,12 @@
+{
+  "display_name": "单行字数调节",
+  "loading_order": 100,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "ST Line Columns",
+  "version": "1.0.0",
+  "auto_update": false,
+  "minimum_client_version": "1.12.0"
+}
